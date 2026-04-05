@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ganti URL sitemap ini dengan URL GitHub Pages Anda saat sudah online
+Sitemap: https://USERNAME.github.io/sitemap.xml
